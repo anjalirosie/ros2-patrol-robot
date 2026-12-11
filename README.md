@@ -2,7 +2,7 @@
 
 Imagine a security robot doing laps around a building. It has a list of spots to visit, and if something's in the way it goes around it instead of crashing. That's what this is, in a simple simulated room.
 
-**Technical side:** A ROS 2 (Jazzy) package with two nodes:
+A ROS 2 (Jazzy) package with two nodes:
 
 - `sim_node`: a small 2D simulator. It takes `/cmd_vel` and publishes `/odom`, TF (`odom -> base_link`), a 360° `/scan` from a simulated lidar, and obstacle markers for RViz.
 - `patrol_node`: drives through a loop of waypoints and steers around obstacles using the lidar. It publishes `/patrol/status` and has a `/patrol/pause` service (`std_srvs/SetBool`).
